@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>MindCheck</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+<div class="container">
+  <div class="header">
+    <h2>🌿 MindCheck</h2>
+    <p>Cek kondisi dirimu hari ini ya 💛</p>
+  </div>
+
+  <div id="symptomContainer"></div>
+
+  <div style="margin-top:14px;">
+    <label style="font-size:14px;margin:10px 0;">Durasi gejala (hari)</label>
+    <input id="durationInput" type="number" min="0" value="1" style="width:100%;padding:12px;border:1px solid #D6EAF2;border-radius:14px;font-size:14px;box-sizing:border-box;">
+  </div>
+  <button onclick="runDiagnosis()">Lanjut</button>
+</div>
+
+<script src="https://unpkg.com/n3/browser/n3.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
